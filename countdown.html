@@ -1,0 +1,392 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2299.77">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="de"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;Countdown Disneyland Paris&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #ffffff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.background {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-image:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at top, rgba(255,255,255,0.18), transparent 55%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>linear-gradient(140deg, #05021a, #140743, #4b1579, #0b163d);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-size: cover;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-position: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transform: scale(1.02);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: -3;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.castle-layer {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.0) 40%),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>url("https://t3.ftcdn.net/jpg/03/96/66/32/360_F_396663291_sMilVELuulnU6Esvunyp9DnnulioA4us.jpg");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-size: cover;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background-position: center bottom;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.35;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: -2;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.overlay {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>radial-gradient(circle at bottom, rgba(0,0,0,0.65), transparent 55%);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: -1;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(2px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(2.4rem, 4.2vw, 3.8rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 0 22px rgba(0,0,0,0.9),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 0 28px rgba(255,210,80,0.8);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>h2 {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: clamp(1.05rem, 2.1vw, 1.4rem);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 400;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.95;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 2.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 0 0 14px rgba(0,0,0,0.9);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.magic-tagline {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.95rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.9;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 0 0 12px rgba(0,0,0,0.9);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.countdown {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>gap: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.time-box {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>min-width: 95px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 1rem 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 18px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: radial-gradient(circle at top, rgba(255,215,120,0.12), rgba(6,4,30,0.9));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>box-shadow:</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 0 20px rgba(0,0,0,0.95),</p>
+<p class="p1"><span class="Apple-converted-space">        </span>0 0 26px rgba(120,170,255,0.25);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>backdrop-filter: blur(4px);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: 1px solid rgba(255,255,255,0.14);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.time-box .value {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 1.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.08em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-bottom: 0.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.time-box .label {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.78rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>letter-spacing: 0.18em;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.85;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.footer-text {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>bottom: 1.3rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 0.8rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>opacity: 0.8;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-shadow: 0 0 10px rgba(0,0,0,0.95);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>canvas#fireworks {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>inset: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>z-index: -1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width: 480px) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.time-box {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>min-width: 75px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>padding: 0.75rem 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.time-box .value {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>font-size: 1.4rem;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="background"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="castle-layer"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="overlay"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;canvas id="fireworks"&gt;&lt;/canvas&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1 id="title"&gt;Countdown Disneyland Paris&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="magic-tagline"&gt;Bis zum magischen Start in den Park&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2 id="subtitle"&gt;Ankunft am 15 März 2026 um 13 Uhr in Disneyland Paris&lt;/h2&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="countdown" id="countdown"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="time-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="value" id="days"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="label"&gt;Tage&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="time-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="value" id="hours"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="label"&gt;Stunden&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="time-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="value" id="minutes"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="label"&gt;Minuten&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="time-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="value" id="seconds"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="label"&gt;Sekunden&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="footer-text"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Echtzeit Countdown für Europa Berlin bis zu eurem Trip nach Disneyland Paris</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Zielzeit</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const targetDate = new Date('2026-03-15T13:00:00+01:00');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function updateCountdown() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const now = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const diff = targetDate - now;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (diff &lt;= 0) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("days").textContent = "0";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("hours").textContent = "0";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("minutes").textContent = "0";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("seconds").textContent = "0";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById("subtitle").textContent = "Die Magie hat begonnen";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>const totalSeconds = Math.floor(diff / 1000);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const days = Math.floor(totalSeconds / (3600 * 24));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const hours = Math.floor((totalSeconds % (3600 * 24)) / 3600);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const minutes = Math.floor((totalSeconds % 3600) / 60);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const seconds = totalSeconds % 60;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("days").textContent = days;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("hours").textContent = String(hours).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>setInterval(updateCountdown, 1000);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>updateCountdown();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// Feuerwerk</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const canvas = document.getElementById('fireworks');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const ctx = canvas.getContext('2d');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let cw = window.innerWidth;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let ch = window.innerHeight;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>canvas.width = cw;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>canvas.height = ch;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.addEventListener('resize', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cw = window.innerWidth;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ch = window.innerHeight;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>canvas.width = cw;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>canvas.height = ch;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>const fireworks = [];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const particles = [];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>class Firework {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>constructor(sx, sy, tx, ty) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.x = sx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.y = sy;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.sx = sx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.sy = sy;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.tx = tx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.ty = ty;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.distanceToTarget = calcDistance(sx, sy, tx, ty);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.distanceTraveled = 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.angle = Math.atan2(ty - sy, tx - sx);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.speed = 4 + Math.random() * 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.acceleration = 1.03;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.brightness = 50 + Math.random() * 30;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coords = [];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coordCount = 5;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>while (this.coords.length &lt; this.coordCount) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>this.coords.push([this.x, this.y]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>update(index) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coords.pop();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coords.unshift([this.x, this.y]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.speed *= this.acceleration;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const vx = Math.cos(this.angle) * this.speed;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const vy = Math.sin(this.angle) * this.speed;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.x += vx;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.y += vy;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.distanceTraveled = calcDistance(this.sx, this.sy, this.x, this.y);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (this.distanceTraveled &gt;= this.distanceToTarget) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>createParticles(this.tx, this.ty);</p>
+<p class="p1"><span class="Apple-converted-space">          </span>fireworks.splice(index, 1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>draw() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const lastCoord = this.coords[this.coords.length - 1];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.moveTo(lastCoord[0], lastCoord[1]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.lineTo(this.x, this.y);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.lineWidth = 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.strokeStyle = "rgba(255,230,180,0.9)";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.stroke();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>class Particle {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>constructor(x, y) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.x = x;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.y = y;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coords = [];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coordCount = 6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>while (this.coords.length &lt; this.coordCount) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>this.coords.push([this.x, this.y]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.angle = Math.random() * Math.PI * 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.speed = Math.random() * 8 + 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.friction = 0.93;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.gravity = 0.22;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.brightness = 60 + Math.random() * 40;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.alpha = 1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.decay = Math.random() * 0.02 + 0.015;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>update(index) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coords.pop();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.coords.unshift([this.x, this.y]);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.speed *= this.friction;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.x += Math.cos(this.angle) * this.speed;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.y += Math.sin(this.angle) * this.speed + this.gravity;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.alpha -= this.decay;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (this.alpha &lt;= this.decay) {</p>
+<p class="p1"><span class="Apple-converted-space">          </span>particles.splice(index, 1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>draw() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const lastCoord = this.coords[this.coords.length - 1];</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.moveTo(lastCoord[0], lastCoord[1]);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.lineTo(this.x, this.y);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.lineWidth = 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.strokeStyle = `rgba(255,240,200,${this.alpha})`;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>ctx.stroke();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function calcDistance(x1, y1, x2, y2) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const xDistance = x1 - x2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const yDistance = y1 - y2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return Math.sqrt(xDistance * xDistance + yDistance * yDistance);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function createParticles(x, y) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const particleCount = 90;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; particleCount; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particles.push(new Particle(x, y));</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>let timer = 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function loop() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>requestAnimationFrame(loop);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.globalCompositeOperation = 'destination-out';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillStyle = 'rgba(0,0,0,0.45)';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillRect(0, 0, cw, ch);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.globalCompositeOperation = 'lighter';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>fireworks.forEach((firework, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>firework.draw();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>firework.update(index);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>particles.forEach((particle, index) =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particle.draw();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>particle.update(index);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (timer &gt;= 9) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const startX = cw / 2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const startY = ch;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const targetX = Math.random() * cw;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const targetY = Math.random() * (ch * 0.45);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>fireworks.push(new Firework(startX, startY, targetX, targetY));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>timer = 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>timer++;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>loop();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
